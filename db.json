@@ -1,0 +1,174 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "name": "Stylo Bic Cristal (lot de 10)",
+      "price": 3.5,
+      "description": "Pack de 10 stylos bille classiques, encre bleue, pointe moyenne",
+      "category": "Stylos",
+      "stock": 196,
+      "image": "https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=300&h=200&fit=crop&crop=center"
+    },
+    {
+      "id": "3",
+      "name": "Sac à dos Eastpak",
+      "price": 49.99,
+      "description": "Sac à dos scolaire 24L, compartiment laptop, garantie 30 ans",
+      "category": "Sacs",
+      "stock": 45,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=300&h=200&fit=crop&crop=center"
+    },
+    {
+      "id": "4",
+      "name": "Trousse en cuir",
+      "price": 12.99,
+      "description": "Trousse rectangulaire en simili cuir, grande capacité",
+      "category": "Trousses",
+      "stock": 80,
+      "image": "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=300&h=200&fit=crop&crop=center"
+    },
+    {
+      "name": "Calculatrice Casio FX-92",
+      "price": 24.99,
+      "description": "Calculatrice scientifique collège, 393 fonctions, écran LCD",
+      "category": "Calculatrices",
+      "stock": 2,
+      "image": "https://images.unsplash.com/photo-1564473185935-5da13f4d2e0e?w=300&h=200&fit=crop&crop=center",
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "name": "Règle Maped 30cm",
+      "price": 1.99,
+      "description": "Règle plate transparente en plastique incassable",
+      "category": "Géométrie",
+      "stock": 120,
+      "image": "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=300&h=200&fit=crop&crop=center"
+    },
+    {
+      "id": "7",
+      "name": "Crayons de couleur (24 pcs)",
+      "price": 8.99,
+      "description": "Boîte de 24 crayons de couleur Faber-Castell, mines résistantes",
+      "category": "Coloriage",
+      "stock": 75,
+      "image": "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=300&h=200&fit=crop&crop=center"
+    },
+    {
+      "id": "8",
+      "name": "Dictionnaire Larousse",
+      "price": 19.99,
+      "description": "Dictionnaire de français illustré, 63000 mots, édition 2024",
+      "category": "Livres",
+      "stock": 35,
+      "image": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=300&h=200&fit=crop&crop=center"
+    },
+    {
+      "name": "Agenda scolaire 2024-2025",
+      "price": 9.99,
+      "description": "Agenda journalier format A5, couverture souple, planning annuel",
+      "category": "Agendas",
+      "stock": 0,
+      "image": "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=300&h=200&fit=crop&crop=center",
+      "id": "9"
+    },
+    {
+      "name": "Compas Staedtler",
+      "price": 12,
+      "description": "Compas de précision avec molette centrale et mine incluse",
+      "category": "Géométrie",
+      "stock": 40,
+      "image": "https://images.unsplash.com/photo-1509228627152-72ae9ae6848d?w=300&h=200&fit=crop&crop=center",
+      "id": "10"
+    },
+    {
+      "id": "11",
+      "name": "Classeur A4 4 anneaux",
+      "price": 5.49,
+      "description": "Classeur rigide format A4, dos 40mm, 4 anneaux ronds",
+      "category": "Classeurs",
+      "stock": 98,
+      "image": "https://images.unsplash.com/photo-1568205631068-13077a359e6f?w=300&h=200&fit=crop&crop=center"
+    },
+    {
+      "id": "12",
+      "name": "Surligneur Stabilo (6 couleurs)",
+      "price": 7.49,
+      "description": "Pack de 6 surligneurs Boss Original, couleurs fluo assorties",
+      "category": "Stylos",
+      "stock": 85,
+      "image": "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=300&h=200&fit=crop&crop=center"
+    },
+    {
+      "id": "7c56",
+      "name": "sac a dos",
+      "price": 50,
+      "description": "sac a dos pour enfant",
+      "category": "sac",
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=300&h=200&fit=crop&crop=center"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "firstName": "Ahmed",
+      "lastName": "Ben Ali",
+      "email": "ahmed.benali@email.com",
+      "role": "Étudiant",
+      "phone": "+216 98 123 456",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+      "createdAt": "2024-09-01"
+    },
+    {
+      "id": "2",
+      "firstName": "Fatma",
+      "lastName": "Trabelsi",
+      "email": "fatma.trabelsi@email.com",
+      "role": "Professeur",
+      "phone": "+216 97 654 321",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&crop=face",
+      "createdAt": "2024-08-15"
+    },
+    {
+      "id": "3",
+      "firstName": "Mohamed",
+      "lastName": "Gharbi",
+      "email": "mohamed.gharbi@email.com",
+      "role": "Étudiant",
+      "phone": "+216 55 789 012",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face",
+      "createdAt": "2024-09-10"
+    },
+    {
+      "id": "4",
+      "firstName": "Salma",
+      "lastName": "Bouazizi",
+      "email": "salma.bouazizi@email.com",
+      "role": "Admin",
+      "phone": "+216 22 345 678",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
+      "createdAt": "2024-07-20"
+    },
+    {
+      "id": "5",
+      "firstName": "Youssef",
+      "lastName": "Mansour",
+      "email": "youssef.mansour@email.com",
+      "role": "Étudiant",
+      "phone": "+216 99 876 543",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
+      "createdAt": "2024-09-05"
+    },
+    {
+      "id": "6",
+      "firstName": "Amira",
+      "lastName": "Hamdi",
+      "email": "amira.hamdi@email.com",
+      "role": "Professeur",
+      "phone": "+216 50 111 222",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop&crop=face",
+      "createdAt": "2024-08-01"
+    }
+  ]
+}
