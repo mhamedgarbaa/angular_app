@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+
+# Build outputs
+/dist
+/.angular/cache
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
